@@ -1,0 +1,14 @@
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.AssemblyInfoInputs.cache
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.AssemblyInfo.cs
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.csproj.CoreCompileInputs.cache
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\bin\Debug\net9.0\Lab3_OOP.exe
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\bin\Debug\net9.0\Lab3_OOP.deps.json
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\bin\Debug\net9.0\Lab3_OOP.runtimeconfig.json
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\bin\Debug\net9.0\Lab3_OOP.dll
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\bin\Debug\net9.0\Lab3_OOP.pdb
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.dll
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\refint\Lab3_OOP.dll
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.pdb
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\Lab3_OOP.genruntimeconfig.cache
+C:\Users\arman\OneDrive\Documents\Lab3_OOP\obj\Debug\net9.0\ref\Lab3_OOP.dll
