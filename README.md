@@ -1,0 +1,2 @@
+- this program is used to help in the calculation matrices and vectors
+- to run the program, simply go to the terminal and type dotnet run
